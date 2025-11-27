@@ -1,0 +1,119 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:color-mix(in srgb, black 20%, lightblue 70%);
+}
+h1{
+    font-size: 40px;
+    background-color: dodgerblue;
+    width: 100%;
+    padding: 20px 0;
+    margin: 0px;
+    border-radius: 15px 15px 0px 0px;
+    text-align: center;
+    color: black;
+    font-style: italic;
+}
+
+.card{
+    width: 50vw;
+    height: max-content;
+    display: flex;
+    padding-bottom:30px ;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    position: absolute;
+    top:10%;
+    left:25%;
+    box-shadow: 5px 5px 20px lightgray;
+    background-color: white;
+    border-radius: 15px;
+    gap: 20px;
+    transition: all 0.3s ease-in-out;
+}
+.card:hover{
+    box-shadow: 8px 8px 25px gray;
+}
+
+.card input[type="number"]{
+    width: 65%;
+    height: 40px;
+    font-size: 30px;
+    text-align: center;
+    border: 2px solid lightgray;
+    border-radius: 10px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.card input[type="number"]:focus{
+    border-color: dodgerblue;
+    box-shadow: 0 0 10px rgba(30, 144, 255, 0.5);
+}
+
+.card #submit{
+    width: 20%;
+    height: 50px;
+    font-size: 30px;
+    border: none;
+    border-radius: 10px;
+    background-color:chartreuse;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.card #submit:hover{
+    background-color: limegreen;
+}
+
+.card #submit:active{
+    transform: scale(0.95);
+}
+
+span{
+    font-size: 24px;
+    margin-top: 20px;
+    cursor: default;
+}
+
+input[type="number"]::-webkit-inner-spin-button{
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+.reset-button{
+    width: max-content;
+    height: 50px;
+    font-size: 30px;
+    border: none;
+    border-radius: 10px;
+    background-color: red;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: black;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.reset-button:hover{
+    background-color: tomato;
+}
+.reset-button:active{
+    transform: scale(0.95);
+}
+
+.container-result{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 10px;
+}
+
+hr{
+    width: 100%;
+    border: none;
+    border-top: 2px solid lightgray;
+}
